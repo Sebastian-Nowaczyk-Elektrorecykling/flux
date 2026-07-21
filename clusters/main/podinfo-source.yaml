@@ -8,4 +8,5 @@ spec:
   interval: 1m0s
   ref:
     branch: main
-  url: https://github.com/Sebastian-Nowaczyk-Elektrorecykling/flux
+  url: https://github.com/stefanprodan/podinfo
+
